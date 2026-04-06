@@ -5,13 +5,13 @@
 📍 Lublin, Lubelskie, Poland  
 📧 sart.ua@gmail.com  
 📱 +48508494545  
-💼 [LinkedIn](https://www.linkedin.com/in/michaelyatsko)
+💼 [LinkedIn](https://www.linkedin.com/in/michael-yatsko)
 
 ---
 
 ## Summary
 
-Skilled DevOps/SRE Engineer, system architect, mentor.  
+Skilled DevOps/SRE Engineer, system architect, mentor.
 Semi-pro IPSC shotgun shooter, amateur Python developer, volunteer, father, gamer.
 
 ---
@@ -37,7 +37,7 @@ Semi-pro IPSC shotgun shooter, amateur Python developer, volunteer, father, game
 ## Experience
 
 ### **Shelf** - Lead SRE
-*June 2023 - Present (2 years 5 months)*
+*June 2023 - November 2025 (2 years 5 months)*
 
 AI startup aimed at providing unstructured data enrichment and management system to prepare proper context for AI.
 
